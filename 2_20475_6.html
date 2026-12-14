@@ -7,6 +7,7 @@
     <!-- Global Theme Manager -->
     <script src="theme-manager.js"></script>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>חשבון אינפיניטסימלי 2 (20475) — יחידה 6: סדרות וטורים של פונקציות — המדריך האינטראקטיבי המלא</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -603,6 +604,21 @@ justify-content: center;
 text-align: center;
 }
 }
+
+/* YT-VIDEO-SUMMARY-CSS */
+.nav-btn.has-video-btn { padding-left: 4.35rem !important; }
+.video-btn-hint {
+    position: absolute; left: 2.25rem; top: 50%; transform: translateY(-50%);
+    width: 1.5rem; height: 1.5rem; border-radius: 0.5rem;
+    background: rgba(255, 255, 255, 0.96); color: #dc2626;
+    border: 1px solid #fca5a5; display: flex; align-items: center; justify-content: center;
+    z-index: 20; transition: all 0.18s ease; text-decoration: none;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+.video-btn-hint:hover {
+    background: #dc2626; color: #ffffff; border-color: #b91c1c;
+    transform: translateY(-50%) scale(1.06);
+}
 </style>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230284c7'%3E%3Cpath d='M18 4H6v2l6.5 6L6 18v2h12v-3h-7l5-5-5-5h7z'/%3E%3C/svg%3E">
 </head>
@@ -757,46 +773,46 @@ text-align: center;
 </div>
 </div>
 <div class="relative group/nav mb-1 nav-row-wrap sidebar-item-row">
-<button class="nav-btn active-nav" data-tab-btn="tab-p1-1" id="btn-tab-p1-1" onclick="switchTab('tab-p1-1')" type="button">
+<button class="nav-btn active-nav has-video-btn" data-tab-btn="tab-p1-1" id="btn-tab-p1-1" onclick="switchTab('tab-p1-1')" type="button">
 <span class="truncate">📐 6.1 התכנסות נקודתית ובמידה שווה (6.1–6.3)</span>
 <span class="nav-count-badge px-1.5 py-0.5 rounded-md bg-sky-100/90 text-sky-800 text-[10px] font-extrabold shrink-0">5</span>
 </button>
-<button class="q-btn-hint absolute left-2 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-sky-800 border border-sky-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-1', '6.1 התכנסות נקודתית ובמידה שווה (6.1–6.3)', event)" title="10 שאלות תרגול והעמקה - סעיף 6.1" type="button">❓</button>
+<button class="q-btn-hint absolute left-2 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-sky-800 border border-sky-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-1', '6.1 התכנסות נקודתית ובמידה שווה (6.1–6.3)', event)" title="10 שאלות תרגול והעמקה - סעיף 6.1" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=uhvSdnCYqAg&list=PLHq-b66xfCAM" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (6.1)" aria-label="סרטון סיכום ב-YouTube (6.1)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-row-wrap sidebar-item-row">
-<button class="nav-btn" data-tab-btn="tab-p1-2" id="btn-tab-p1-2" onclick="switchTab('tab-p1-2')" type="button">
+<button class="nav-btn has-video-btn" data-tab-btn="tab-p1-2" id="btn-tab-p1-2" onclick="switchTab('tab-p1-2')" type="button">
 <span class="truncate">⚡ 6.2 רציפות הגבול, משפט דיני ומבחן קושי (6.4–6.6)</span>
 <span class="nav-count-badge px-1.5 py-0.5 rounded-md bg-sky-100/90 text-sky-800 text-[10px] font-extrabold shrink-0">4</span>
 </button>
-<button class="q-btn-hint absolute left-2 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-sky-800 border border-sky-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-2', '6.2 רציפות הגבול, משפט דיני ומבחן קושי (6.4–6.6)', event)" title="10 שאלות תרגול והעמקה - סעיף 6.2" type="button">❓</button>
+<button class="q-btn-hint absolute left-2 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-sky-800 border border-sky-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-2', '6.2 רציפות הגבול, משפט דיני ומבחן קושי (6.4–6.6)', event)" title="10 שאלות תרגול והעמקה - סעיף 6.2" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=VZg_naxOdcA&list=PLHq-b66xfCAM" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (6.2)" aria-label="סרטון סיכום ב-YouTube (6.2)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-row-wrap sidebar-item-row">
-<button class="nav-btn" data-tab-btn="tab-p1-3" id="btn-tab-p1-3" onclick="switchTab('tab-p1-3')" type="button">
+<button class="nav-btn has-video-btn" data-tab-btn="tab-p1-3" id="btn-tab-p1-3" onclick="switchTab('tab-p1-3')" type="button">
 <span class="truncate">🏛️ 6.3 טורי פונקציות ומבחן ויירשטראס (6.2*–6.7)</span>
 <span class="nav-count-badge px-1.5 py-0.5 rounded-md bg-sky-100/90 text-sky-800 text-[10px] font-extrabold shrink-0">4</span>
 </button>
-<button class="q-btn-hint absolute left-2 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-sky-800 border border-sky-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-3', '6.3 טורי פונקציות ומבחן ה-M של ויירשטראס (6.2*–6.7)', event)" title="10 שאלות תרגול והעמקה - סעיף 6.3" type="button">❓</button>
+<button class="q-btn-hint absolute left-2 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-sky-800 border border-sky-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-3', '6.3 טורי פונקציות ומבחן ה-M של ויירשטראס (6.2*–6.7)', event)" title="10 שאלות תרגול והעמקה - סעיף 6.3" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=WxrmXZeaqr0&list=PLHq-b66xfCAM" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (6.3)" aria-label="סרטון סיכום ב-YouTube (6.3)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-row-wrap sidebar-item-row">
-<button class="nav-btn" data-tab-btn="tab-p1-4" id="btn-tab-p1-4" onclick="switchTab('tab-p1-4')" type="button">
+<button class="nav-btn has-video-btn" data-tab-btn="tab-p1-4" id="btn-tab-p1-4" onclick="switchTab('tab-p1-4')" type="button">
 <span class="truncate">🔄 6.4 אינטגרציה וגזירה איבר־איבר (6.8–6.9*)</span>
 <span class="nav-count-badge px-1.5 py-0.5 rounded-md bg-sky-100/90 text-sky-800 text-[10px] font-extrabold shrink-0">3</span>
 </button>
-<button class="q-btn-hint absolute left-2 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-sky-800 border border-sky-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-4', '6.4 אינטגרציה וגזירה איבר־איבר (6.8–6.9*)', event)" title="10 שאלות תרגול והעמקה - סעיף 6.4" type="button">❓</button>
+<button class="q-btn-hint absolute left-2 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-sky-800 border border-sky-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-4', '6.4 אינטגרציה וגזירה איבר־איבר (6.8–6.9*)', event)" title="10 שאלות תרגול והעמקה - סעיף 6.4" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=QitHR5TvsJo&list=PLHq-b66xfCAM" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (6.4)" aria-label="סרטון סיכום ב-YouTube (6.4)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-row-wrap sidebar-item-row">
-<button class="nav-btn" data-tab-btn="tab-p1-5" id="btn-tab-p1-5" onclick="switchTab('tab-p1-5')" type="button">
+<button class="nav-btn has-video-btn" data-tab-btn="tab-p1-5" id="btn-tab-p1-5" onclick="switchTab('tab-p1-5')" type="button">
 <span class="truncate">🎯 6.5–6.6 טורי חזקות ורדיוס התכנסות (6.10–6.12)</span>
 <span class="nav-count-badge px-1.5 py-0.5 rounded-md bg-sky-100/90 text-sky-800 text-[10px] font-extrabold shrink-0">4</span>
 </button>
-<button class="q-btn-hint absolute left-2 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-sky-800 border border-sky-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-5', '6.5–6.6 טורי חזקות, רדיוס התכנסות והמנה הראשונה (6.10–6.12)', event)" title="10 שאלות תרגול והעמקה - סעיפים 6.5–6.6" type="button">❓</button>
+<button class="q-btn-hint absolute left-2 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-sky-800 border border-sky-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-5', '6.5–6.6 טורי חזקות, רדיוס התכנסות והמנה הראשונה (6.10–6.12)', event)" title="10 שאלות תרגול והעמקה - סעיפים 6.5–6.6" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=FsXzsR5bJR8&list=PLHq-b66xfCAM" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (6.5)" aria-label="סרטון סיכום ב-YouTube (6.5)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-row-wrap sidebar-item-row">
-<button class="nav-btn" data-tab-btn="tab-p1-6" id="btn-tab-p1-6" onclick="switchTab('tab-p1-6')" type="button">
+<button class="nav-btn has-video-btn" data-tab-btn="tab-p1-6" id="btn-tab-p1-6" onclick="switchTab('tab-p1-6')" type="button">
 <span class="truncate">👑 6.6–6.7 משפט אבל, טורי טיילור וזטא (6.13–6.15)</span>
 <span class="nav-count-badge px-1.5 py-0.5 rounded-md bg-sky-100/90 text-sky-800 text-[10px] font-extrabold shrink-0">5</span>
 </button>
-<button class="q-btn-hint absolute left-2 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-sky-800 border border-sky-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-6', '6.6–6.7 משפט אבל, טורי טיילור ופונקציית זטא של רימן (6.13–6.15)', event)" title="10 שאלות תרגול והעמקה - סעיפים 6.6–6.7" type="button">❓</button>
+<button class="q-btn-hint absolute left-2 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-sky-800 border border-sky-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-6', '6.6–6.7 משפט אבל, טורי טיילור ופונקציית זטא של רימן (6.13–6.15)', event)" title="10 שאלות תרגול והעמקה - סעיפים 6.6–6.7" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=1uGCGc4TjqA&list=PLHq-b66xfCAM" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (6.6)" aria-label="סרטון סיכום ב-YouTube (6.6)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <hr class="part-divider"/>
 <!-- Part 2 -->
@@ -1217,6 +1233,53 @@ $$\lim_{n \to \infty} c_n = \lim_{n \to \infty} \sup_{x \in I} |f_n(x) - f(x)| =
 <p class="theorems-explanation">סעיף א' מאפשר להוכיח התכנסות במ"ש באמצעות הערכה גסה ללא גזירה מפורשת של ההפרש, ואילו סעיף ב' מספק דרך מיידית להפרכת התכנסות במ"ש על־ידי הצבעה על סדרת נקודות שבה השגיאה אינה מתאפסת.</p>
 </div>
 </div>
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-sky-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-sky-50/90 via-white to-blue-50/70 border-b border-sky-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • יחידה 6.1</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-sky-950 leading-snug mt-0.5">
+                    6.1 התכנסות נקודתית ובמידה שווה (6.1–6.3)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=uhvSdnCYqAg&list=PLHq-b66xfCAM"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-sky-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="uhvSdnCYqAg"
+            data-yt-list="PLHq-b66xfCAM"
+            data-yt-title="6.1 התכנסות נקודתית ובמידה שווה (6.1–6.3) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="6.1 התכנסות נקודתית ובמידה שווה (6.1–6.3) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div class="subchapter-nav-bar flex justify-end mt-8 pt-4 border-t border-sky-200/80 no-print">
 <button type="button" onclick="switchTab('tab-p1-2')" class="subchapter-single-next-btn px-6 py-3 rounded-2xl bg-gradient-to-l from-sky-600 via-blue-600 to-indigo-600 hover:from-sky-700 hover:via-blue-700 hover:to-indigo-700 text-white font-black text-xs sm:text-sm shadow-md hover:shadow-lg transition-all flex items-center gap-2.5 cursor-pointer">
 <span>המשך לתת־הפרק הבא: 6.2 רציפות הגבול, משפט דיני ומבחן קושי (6.4–6.6)</span>
@@ -1454,6 +1517,53 @@ $$|f_n(x) - f_m(x)| < \varepsilon$$</div>
 <p class="theorems-explanation">מבחן קושי מאפיין התכנסות במידה שווה על־ידי התקרבות אחידה של איברי הסדרה זה לזה, ומהווה את היסוד התאורטי להוכחת מבחני ההתכנסות לטורי פונקציות.</p>
 </div>
 </div>
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-sky-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-sky-50/90 via-white to-blue-50/70 border-b border-sky-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • יחידה 6.2</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-sky-950 leading-snug mt-0.5">
+                    6.2 רציפות הגבול, משפט דיני ומבחן קושי (6.4–6.6)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=VZg_naxOdcA&list=PLHq-b66xfCAM"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-sky-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="VZg_naxOdcA"
+            data-yt-list="PLHq-b66xfCAM"
+            data-yt-title="6.2 רציפות הגבול, משפט דיני ומבחן קושי (6.4–6.6) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="6.2 רציפות הגבול, משפט דיני ומבחן קושי (6.4–6.6) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div class="subchapter-nav-bar flex justify-end mt-8 pt-4 border-t border-sky-200/80 no-print">
 <button type="button" onclick="switchTab('tab-p1-3')" class="subchapter-single-next-btn px-6 py-3 rounded-2xl bg-gradient-to-l from-sky-600 via-blue-600 to-indigo-600 hover:from-sky-700 hover:via-blue-700 hover:to-indigo-700 text-white font-black text-xs sm:text-sm shadow-md hover:shadow-lg transition-all flex items-center gap-2.5 cursor-pointer">
 <span>המשך לתת־הפרק הבא: 6.3 טורי פונקציות ומבחן ה־M של ויירשטראס (6.2*–6.7)</span>
@@ -1700,6 +1810,53 @@ $$\lim_{n \to \infty} \sup_{x \in I} |u_n(x)| = 0$$
 <p class="theorems-explanation">מבחן ויירשטראס חוסם את הזנב של טור הפונקציות בכל נקודה $x \in I$ על־ידי הזנב של טור המספרים המתכנס $\sum a_n$, ובכך מבטיח התכנסות בהחלט ובמידה שווה ב־$I$.</p>
 </div>
 </div>
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-sky-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-sky-50/90 via-white to-blue-50/70 border-b border-sky-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • יחידה 6.3</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-sky-950 leading-snug mt-0.5">
+                    6.3 טורי פונקציות ומבחן ויירשטראס (6.2*–6.7)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=WxrmXZeaqr0&list=PLHq-b66xfCAM"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-sky-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="WxrmXZeaqr0"
+            data-yt-list="PLHq-b66xfCAM"
+            data-yt-title="6.3 טורי פונקציות ומבחן ויירשטראס (6.2*–6.7) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="6.3 טורי פונקציות ומבחן ויירשטראס (6.2*–6.7) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div class="subchapter-nav-bar flex justify-end mt-8 pt-4 border-t border-sky-200/80 no-print">
 <button type="button" onclick="switchTab('tab-p1-4')" class="subchapter-single-next-btn px-6 py-3 rounded-2xl bg-gradient-to-l from-sky-600 via-blue-600 to-indigo-600 hover:from-sky-700 hover:via-blue-700 hover:to-indigo-700 text-white font-black text-xs sm:text-sm shadow-md hover:shadow-lg transition-all flex items-center gap-2.5 cursor-pointer">
 <span>המשך לתת־הפרק הבא: 6.4 אינטגרציה וגזירה איבר־איבר (6.8–6.9*)</span>
@@ -1901,6 +2058,53 @@ $$S'(x) = \left(\sum_{n=1}^\infty u_n(x)\right)' = \sum_{n=1}^\infty u_n'(x)$$</
 <p class="theorems-explanation">משפט זה מאפשר לגזור טור פונקציות איבר־איבר כאשר הטור המקורי מתכנס וטור הנגזרות מתכנס במידה שווה בקטע (או בכל תת־קטע סגור סביב הנקודה הנבדקת).</p>
 </div>
 </div>
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-sky-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-sky-50/90 via-white to-blue-50/70 border-b border-sky-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • יחידה 6.4</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-sky-950 leading-snug mt-0.5">
+                    6.4 אינטגרציה וגזירה איבר־איבר (6.8–6.9*)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=QitHR5TvsJo&list=PLHq-b66xfCAM"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-sky-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="QitHR5TvsJo"
+            data-yt-list="PLHq-b66xfCAM"
+            data-yt-title="6.4 אינטגרציה וגזירה איבר־איבר (6.8–6.9*) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="6.4 אינטגרציה וגזירה איבר־איבר (6.8–6.9*) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div class="subchapter-nav-bar flex justify-end mt-8 pt-4 border-t border-sky-200/80 no-print">
 <button type="button" onclick="switchTab('tab-p1-5')" class="subchapter-single-next-btn px-6 py-3 rounded-2xl bg-gradient-to-l from-sky-600 via-blue-600 to-indigo-600 hover:from-sky-700 hover:via-blue-700 hover:to-indigo-700 text-white font-black text-xs sm:text-sm shadow-md hover:shadow-lg transition-all flex items-center gap-2.5 cursor-pointer">
 <span>המשך לתת־הפרק הבא: 6.5–6.6 טורי חזקות, רדיוס התכנסות והמנה הראשונה (6.10–6.12)</span>
@@ -2130,6 +2334,53 @@ $$f'(x) = \left(\sum_{n=0}^\infty a_n x^n\right)' = \sum_{n=1}^\infty n a_n x^{n
 <p class="theorems-explanation">משפט 6.12 (המהווה את 'המנה הראשונה' של התוצאות על טורי חזקות) מבטיח כי בתוך הקטע הפתוח $(-R,R)$ סכום טור החזקות גזיר אינסוף פעמים ומותר לגזור ולבצע לו אינטגרציה איבר־איבר מבלי לשנות את רדיוס ההתכנסות.</p>
 </div>
 </div>
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-sky-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-sky-50/90 via-white to-blue-50/70 border-b border-sky-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • יחידה 6.5</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-sky-950 leading-snug mt-0.5">
+                    6.5–6.6 טורי חזקות ורדיוס התכנסות (6.10–6.12)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=FsXzsR5bJR8&list=PLHq-b66xfCAM"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-sky-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="FsXzsR5bJR8"
+            data-yt-list="PLHq-b66xfCAM"
+            data-yt-title="6.5–6.6 טורי חזקות ורדיוס התכנסות (6.10–6.12) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="6.5–6.6 טורי חזקות ורדיוס התכנסות (6.10–6.12) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div class="subchapter-nav-bar flex justify-end mt-8 pt-4 border-t border-sky-200/80 no-print">
 <button type="button" onclick="switchTab('tab-p1-6')" class="subchapter-single-next-btn px-6 py-3 rounded-2xl bg-gradient-to-l from-sky-600 via-blue-600 to-indigo-600 hover:from-sky-700 hover:via-blue-700 hover:to-indigo-700 text-white font-black text-xs sm:text-sm shadow-md hover:shadow-lg transition-all flex items-center gap-2.5 cursor-pointer">
 <span>המשך לתת־הפרק הבא: 6.6–6.7 משפט אבל, טורי טיילור ופונקציית זטא של רימן (6.13–6.15)</span>
@@ -2414,6 +2665,53 @@ $$\lim_{n \to \infty} R_n(x) = 0 \quad \forall x \in (-R, R)$$</div>
 <p class="theorems-explanation">גזירות אינסוף פעמים והתכנסות טור מקלורן אינן מספיקות לבדן לכך שהטור יתכנס אל הפונקציה $f(x)$ עצמה; התנאי המדויק לכך הוא התאפסות השארית $R_n(x) \to 0$.</p>
 </div>
 </div>
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-sky-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-sky-50/90 via-white to-blue-50/70 border-b border-sky-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • יחידה 6.6</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-sky-950 leading-snug mt-0.5">
+                    6.6–6.7 משפט אבל, טורי טיילור וזטא (6.13–6.15)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=1uGCGc4TjqA&list=PLHq-b66xfCAM"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-sky-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="1uGCGc4TjqA"
+            data-yt-list="PLHq-b66xfCAM"
+            data-yt-title="6.6–6.7 משפט אבל, טורי טיילור וזטא (6.13–6.15) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="6.6–6.7 משפט אבל, טורי טיילור וזטא (6.13–6.15) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div class="subchapter-nav-bar flex justify-end mt-8 pt-4 border-t border-sky-200/80 no-print">
 <button type="button" onclick="switchTab('tab-p2-1')" class="subchapter-single-next-btn px-6 py-3 rounded-2xl bg-gradient-to-l from-sky-600 via-blue-600 to-indigo-600 hover:from-sky-700 hover:via-blue-700 hover:to-indigo-700 text-white font-black text-xs sm:text-sm shadow-md hover:shadow-lg transition-all flex items-center gap-2.5 cursor-pointer">
 <span>המשך לתת־הפרק הבא: הוכחות 6.1: שאלה 5, למה 6.3 ושאלה 7</span>
@@ -6839,6 +7137,7 @@ switchTab(ALL_TABS[nextIdx]);
 }
 window.nextTab = nextTab;
 function switchTab(tabId, skipScroll) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
 const target = document.getElementById(tabId);
 if (!target) return;
 document.querySelectorAll('.tab-content, .tab-pane').forEach(el => el.classList.remove('active'));
@@ -6881,6 +7180,7 @@ eyelevel: "📖",
 theorems: "⚡"
 };
 function setPedagogyMode(mode) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
 if (!['formal', 'eyelevel', 'theorems'].includes(mode)) mode = 'formal';
 currentPedagogyMode = mode;
 document.body.setAttribute('data-pedagogy-mode', mode);
@@ -7062,6 +7362,80 @@ closeQuestionsModal();
     <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js'
         data-cf-beacon='{"token": "4948e55bba714cb7b0ecc51eaee2e0df"}'></script>
     <!-- End Cloudflare Web Analytics -->
+
+
+
+<script id="yt-summary-video-script">
+/* YT-VIDEO-SUMMARY-JS */
+function pauseAllSummaryVideos() {
+    document.querySelectorAll('.yt-summary-iframe').forEach(frame => {
+        try {
+            if (frame.contentWindow) {
+                frame.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*');
+            }
+        } catch (e) {}
+    });
+}
+
+function initYouTubeSummaryPlayers() {
+    const isHttpOrigin = (window.location.protocol === 'http:' || window.location.protocol === 'https:')
+        && window.location.origin && window.location.origin !== 'null';
+
+    document.querySelectorAll('.yt-player-slot[data-yt-id]').forEach(slot => {
+        const videoId = slot.getAttribute('data-yt-id');
+        const listId = slot.getAttribute('data-yt-list') || '';
+        const title = slot.getAttribute('data-yt-title') || 'סרטון סיכום';
+        const watchUrl = 'https://www.youtube.com/watch?v=' + encodeURIComponent(videoId) + (listId ? '&list=' + encodeURIComponent(listId) : '');
+        const iframe = slot.querySelector('.yt-summary-iframe');
+
+        if (isHttpOrigin && iframe) {
+            const params = new URLSearchParams({
+                rel: '0',
+                enablejsapi: '1',
+                origin: window.location.origin
+            });
+            iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+            if (!iframe.getAttribute('src')) {
+                iframe.src = 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) + '?' + params.toString();
+            }
+        } else if (!isHttpOrigin && !slot.dataset.ytFallbackReady) {
+            slot.dataset.ytFallbackReady = '1';
+            slot.innerHTML = '';
+            const link = document.createElement('a');
+            link.href = watchUrl;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.className = 'group absolute inset-0 block w-full h-full overflow-hidden';
+            link.title = title;
+
+            const img = document.createElement('img');
+            img.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/maxresdefault.jpg';
+            img.alt = title;
+            img.className = 'w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-[1.02] transition-all duration-300';
+            img.onerror = function() {
+                if (!this.dataset.fb) {
+                    this.dataset.fb = '1';
+                    this.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/hqdefault.jpg';
+                }
+            };
+
+            const overlay = document.createElement('div');
+            overlay.className = 'absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/10 flex flex-col items-center justify-center p-4';
+            overlay.innerHTML = '<div class="w-16 h-12 md:w-20 md:h-14 rounded-2xl bg-red-600/95 group-hover:bg-red-600 group-hover:scale-110 text-white flex items-center justify-center shadow-2xl transition-all duration-200"><svg viewBox="0 0 24 24" class="w-8 h-8 md:w-10 md:h-10" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg></div><div class="mt-3 px-3 py-1 rounded-full bg-black/75 backdrop-blur-xs text-white text-xs font-bold border border-white/20 text-center">צפייה ב-YouTube</div>';
+
+            link.appendChild(img);
+            link.appendChild(overlay);
+            slot.appendChild(link);
+        }
+    });
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initYouTubeSummaryPlayers);
+} else {
+    initYouTubeSummaryPlayers();
+}
+</script>
 
 </body>
 </html>
